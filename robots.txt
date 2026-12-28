@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /ideas/
+
+Sitemap: https://hasnaa-abdalla.github.io/sitemap.xml
